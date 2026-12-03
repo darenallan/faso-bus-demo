@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Modèle de la PWA (export web en mode « single »). Expo y injecte le titre et le bundle JS.
+     Pas de script en ligne : prépare une CSP stricte (script-src 'self'). -->
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Faso Bus</title>
+    <link rel="manifest" href="/faso-bus-demo/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/faso-bus-demo/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Faso Bus" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <style id="expo-reset">
+      /* Réinitialisation recommandée par react-native-web : page pleine hauteur, sans défilement du body. */
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+        margin: 0;
+        /* Fond de la marque pendant le chargement (même couleur que l'écran de démarrage de l'APK). */
+        background-color: #08260f;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#08260F">
+<meta name="description" content="Lignes, arrêts, horaires et bus du réseau SOTRACO à Ouagadougou, même sans connexion.">
+<link rel="icon" href="/faso-bus-demo/favicon.ico"/><link rel="preload" href="/faso-bus-demo/_expo/static/css/maplibre-gl-dc3f9f1339c2c312db0e4c8f314a98f9.css" as="style">
+<link rel="stylesheet" href="/faso-bus-demo/_expo/static/css/maplibre-gl-dc3f9f1339c2c312db0e4c8f314a98f9.css"></head>
+  <body>
+    <noscript>Faso Bus a besoin de JavaScript pour fonctionner.</noscript>
+    <div id="root"></div>
+  <script src="/faso-bus-demo/_expo/static/js/web/entry-ba07bcb1921019433920f6ab05fa4f42.js" defer></script>
+</body>
+</html>

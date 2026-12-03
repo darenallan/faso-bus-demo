@@ -1,0 +1,38 @@
+{
+  "id": "/faso-bus-demo/",
+  "name": "Faso Bus",
+  "short_name": "Faso Bus",
+  "description": "Lignes, arrêts, horaires et bus du réseau SOTRACO à Ouagadougou, même sans connexion.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/faso-bus-demo/",
+  "scope": "/faso-bus-demo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08260F",
+  "theme_color": "#08260F",
+  "categories": [
+    "travel",
+    "navigation"
+  ],
+  "icons": [
+    {
+      "src": "/faso-bus-demo/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/faso-bus-demo/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/faso-bus-demo/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
